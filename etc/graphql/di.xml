@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <!--
+        Always-apply rules answer before core looks the URL up; not-found-only rules (and the
+        automatic product redirects) after core finds nothing. Route is the concrete resolver class:
+        no preference or virtualType names it.
+    -->
+    <type name="Magento\UrlRewriteGraphQl\Model\Resolver\Route">
+        <plugin name="mageos_redirect_route" type="MageOS\RedirectGraphQl\Plugin\RoutePlugin"/>
+    </type>
+</config>

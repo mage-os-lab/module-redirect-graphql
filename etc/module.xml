@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Module/etc/module.xsd">
+    <module name="MageOS_RedirectGraphQl">
+        <sequence>
+            <!-- The matcher and hit recorder this module answers route with. -->
+            <module name="MageOS_Redirect"/>
+            <!-- The route resolver this module plugs. -->
+            <module name="Magento_UrlRewriteGraphQl"/>
+            <module name="Magento_GraphQlCache"/>
+            <!-- Declares the `store` attribute of the GraphQL context the plugin reads the store from. -->
+            <module name="Magento_StoreGraphQl"/>
+        </sequence>
+    </module>
+</config>

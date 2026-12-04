@@ -1,0 +1,21 @@
+{
+    "$schema": "vendor/infection/infection/resources/schema.json",
+    // The plugin's logic is unit-testable: it maps a match to route's answer and decides when core
+    // answers. Everything it calls is doubled.
+    "source": {
+        "directories": ["Plugin"]
+    },
+    "mutators": { "@default": true },
+    "phpUnit": { "configDir": "." },
+    // Infection runs PHPUnit from the module directory, where Magento's code generator has never
+    // run; a test that doubles a generated class is tagged magento-generated and runs in the unit
+    // job, inside an installation.
+    "testFrameworkOptions": "--exclude-group=magento-generated",
+    // PLAN-I D7: fixed before anything was measured; never lowered to pass.
+    "minMsi": 70,
+    "minCoveredMsi": 85,
+    "logs": {
+        "text": "infection.log",
+        "github": true
+    }
+}
