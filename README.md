@@ -7,7 +7,7 @@ redirects as Luma and Hyvä do. It adds no schema: `route` keeps core's contract
 ## Install
 
 ```bash
-composer require mage-os/module-redirect-graph-ql
+composer require mage-os/module-redirect-graphql
 bin/magento module:enable MageOS_RedirectGraphQl
 bin/magento setup:upgrade
 ```

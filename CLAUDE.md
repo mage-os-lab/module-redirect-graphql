@@ -5,7 +5,7 @@ developers) and into MageOS_Redirect's `docs/` rather than repeating them.
 
 ## What this module is, and is not
 
-`mage-os/module-redirect-graph-ql` answers GraphQL's `route` query from MageOS_Redirect's rules, so
+`mage-os/module-redirect-graphql` answers GraphQL's `route` query from MageOS_Redirect's rules, so
 a headless storefront redirects as Luma and Hyvä do. It is one plugin, one small service and no
 schema: `route` keeps core's contract.
 
